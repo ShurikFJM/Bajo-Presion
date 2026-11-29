@@ -65,13 +65,118 @@ MonoBehaviour:
   generalScrollSpeed: 18
   sessions:
   - tracker:
-      mostClicked: []
-      recentlyClicked: []
+      mostClicked:
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
+        count: 24
+        gameObjects:
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
+        count: 6
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
+        count: 5
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
+        count: 5
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
+        count: 3
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Main Camera[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Managers[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Directional Light[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      recentlyClicked:
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Managers[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Main Camera[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Directional Light[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
       mostClickedContents: []
       recentlyClickedContents: []
     sceneGUID: 51a44309c881c934288637c2a8f00cef
     sceneName: MainMenu
-    lastSaveTimePrint: 07:37 PM (November 28, 2026)
+    lastSaveTimePrint: 03:17 PM (November 29, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -82,31 +187,31 @@ MonoBehaviour:
     suggestedHeight: 0
     userAssetViewSize: -1
     previewHeight: 0
-    scrollPosition: {x: 0, y: 0}
+    scrollPosition: {x: 0, y: 216}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 64
+    lastValidTabWidth: 62
     alreadyCalculatedHeight: 0
-    lastKnownHeight: 0
+    lastKnownHeight: 1
     tabs:
-    - path: 
+    - path: '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
       paths: []
-      tabWidth: 61
-      name: 
-      icon: {fileID: 0}
-      shortName: New Tab
+      tabWidth: 59
+      name: Player
+      icon: {fileID: 5134774851033864187, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: Player
       filterString: 
-      newTab: 1
-      scrollPosition: 0
-      isSelected: 0
+      newTab: 0
+      scrollPosition: 216
+      isSelected: 1
       allCollapsed: 0
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: New Tab
+        m_Text: Player
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "New Tab\u200B"
+        m_TextWithWhitespace: "Player\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
@@ -145,21 +250,112 @@ MonoBehaviour:
       savePlayModeTransform: 0
       index: 0
       historyPosition: 0
-      componentMaps: []
-      historyPaths: []
+      componentMaps:
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: transform
+        niceComponentName: transform
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: spriterenderer
+        niceComponentName: sprite renderer
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: rigidbody2d
+        niceComponentName: rigidbody 2d
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: submarineplayer
+        niceComponentName: submarine player
+      historyPaths:
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Managers[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"//Mapa[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"//Gameplay[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"//Managers[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Main Camera[0]"}'
+        prefab: 0
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
+      - 959eb5b8f34b42b429e36125f8e1b005
+    - assetGUIDs:
       - 4b175383fe342ec49a06de4cd6e7ba49
     - assetGUIDs:
       - cdb63d7c2bf1e784887244b62c3003ec
     - assetGUIDs:
+      - 30c53d11ea2a11d419b238e9d731e0dc
+    - assetGUIDs:
+      - 28b58f5ddf13b5043902d9bec5cb23e4
+    - assetGUIDs:
+      - 2bd52473be345154a9a23f1ca59266a2
+    - assetGUIDs:
+      - ddc412f6210687b46a6eee6409e528b5
+      - 2bd52473be345154a9a23f1ca59266a2
+    - assetGUIDs:
+      - ddc412f6210687b46a6eee6409e528b5
+    - assetGUIDs:
+      - c00740fc41ed21d4aa66d5269c5f9b71
+    - assetGUIDs:
       - 51a44309c881c934288637c2a8f00cef
-    targetObject: {fileID: -944628639613478452, guid: 4b175383fe342ec49a06de4cd6e7ba49, type: 3}
+    targetObject: {fileID: 0}
     targetObjects: []
-    lastSelectedAsset: Assets/_BajoPresion/Input/SubmarineControls.inputactions
+    lastSelectedAsset: 
     lastClickedTab: -1
     previousTab: 0
   tipsShown: 01000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000

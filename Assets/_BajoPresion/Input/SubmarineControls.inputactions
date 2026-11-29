@@ -3,7 +3,7 @@
     "name": "SubmarineControls",
     "maps": [
         {
-            "name": "Player",
+            "name": "Gameplay",
             "id": "e531b303-1b11-4108-a2ef-6820548648ca",
             "actions": [
                 {
