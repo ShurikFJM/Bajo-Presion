@@ -36,7 +36,7 @@ MonoBehaviour:
   showFocusButton: 1
   showSelectButton: 1
   showMaximizeButton: 0
-  assetPreviewExpanded: 1
+  assetPreviewExpanded: 0
   showLastClicked: 1
   showMostClicked: 1
   showIcons: 1
@@ -67,37 +67,76 @@ MonoBehaviour:
   - tracker:
       mostClicked:
       - paths:
-        - 
-        count: 1
-        gameObjects: []
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Reactor[0]"}'
+        count: 3
+        gameObjects:
+        - {fileID: 0}
       - paths:
-        - 
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Generador[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Bombs[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"SubmarineMainLight[0]"}'
         count: 1
-        gameObjects: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"GameManager[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Valve[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
       recentlyClicked:
       - paths:
-        - 
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
         count: 1
-        gameObjects: []
+        gameObjects:
+        - {fileID: 0}
       - paths:
-        - 
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Bombs[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Generador[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Reactor[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Valve[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"GameManager[0]"}'
         count: 1
-        gameObjects: []
-      - paths: []
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"SubmarineMainLight[0]"}'
         count: 1
-        gameObjects: []
+        gameObjects:
+        - {fileID: 0}
       - paths: []
         count: 1
         gameObjects: []
@@ -111,7 +150,7 @@ MonoBehaviour:
       recentlyClickedContents: []
     sceneGUID: 51a44309c881c934288637c2a8f00cef
     sceneName: Gameplay
-    lastSaveTimePrint: 11:51 PM (November 29, 2026)
+    lastSaveTimePrint: 04:15 AM (November 30, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -125,28 +164,28 @@ MonoBehaviour:
     scrollPosition: {x: 0, y: 0}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 106
+    lastValidTabWidth: 62
     alreadyCalculatedHeight: 0
     lastKnownHeight: 0
     tabs:
-    - path: '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"GameManager[0]"}'
+    - path: '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
       paths: []
-      tabWidth: 103
-      name: GameManager
-      icon: {fileID: 148978298399363526, guid: 0000000000000000d000000000000000, type: 0}
-      shortName: GameManager
+      tabWidth: 59
+      name: Player
+      icon: {fileID: 5134774851033864187, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: Player
       filterString: 
       newTab: 0
       scrollPosition: 0
-      isSelected: 0
+      isSelected: 1
       allCollapsed: 0
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: GameManager
+        m_Text: Player
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "GameManager\u200B"
+        m_TextWithWhitespace: "Player\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
@@ -204,8 +243,8 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: pausecontroller
-        niceComponentName: pause controller
+        componentName: spriterenderer
+        niceComponentName: sprite renderer
       - index: 0
         component: {fileID: 0}
         missingComponentID:
@@ -214,8 +253,18 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: pressurehull
-        niceComponentName: pressure hull
+        componentName: rigidbody2d
+        niceComponentName: rigidbody 2d
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: circlecollider2d
+        niceComponentName: circle collider 2d
       - index: 0
         component: {fileID: 0}
         missingComponentID:
@@ -224,102 +273,84 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: languagebuttonui
-        niceComponentName: language button ui
+        componentName: submarineplayer
+        niceComponentName: submarine player
       historyPaths:
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Bombs[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Generador[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Reactor[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Valve[0]"}'
+        prefab: 0
       - paths:
         - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"GameManager[0]"}'
         prefab: 0
       - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"AudioManager[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"SubmarineMainLight[0]"}'
         prefab: 0
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
-      - cdb63d7c2bf1e784887244b62c3003ec
+      - 959eb5b8f34b42b429e36125f8e1b005
+    - assetGUIDs:
+      - 30c53d11ea2a11d419b238e9d731e0dc
     - assetGUIDs:
       - 51a44309c881c934288637c2a8f00cef
     - assetGUIDs:
+      - cdb63d7c2bf1e784887244b62c3003ec
+    - assetGUIDs:
+      - ce0c6f7861a09334a86606ed21f29b16
+    - assetGUIDs:
+      - 44b55f2056d35ee4f9ccd550c7ae9b12
+    - assetGUIDs:
+      - 1e5a5b9a1a621b34ca42eb228ec0d5a9
+    - assetGUIDs:
       - a4bc1615e553e694daa714258e2eb1e6
     - assetGUIDs:
-      - 93b1dab858b5f8d4085c0c1ac3d7718a
+      - dbf0ad0b368429d42a4878f0fcc31d8c
     - assetGUIDs:
-      - becc8b52c410b034b88040264ce8c64e
+      - 0a9f56456767b2245833a5653500e3f4
     - assetGUIDs:
-      - 69619712e7615984ea170ccef8c9b414
-    - assetGUIDs:
-      - e89ede4d76b03a243b3a2a1f59f54a57
-    - assetGUIDs:
-      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
-    - assetGUIDs:
-      - 1ccc887783db0a345ae2e8872789f81a
-    - assetGUIDs:
-      - 1ccc887783db0a345ae2e8872789f81a
-      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
-    - assetGUIDs:
-      - 65f6b141ae5f0e24dbcec354aafb9163
-    targetObject: {fileID: 102900000, guid: cdb63d7c2bf1e784887244b62c3003ec, type: 3}
+      - 4e4228adc690dcd4c88be3dd2830a500
+    targetObject: {fileID: 0}
     targetObjects: []
-    lastSelectedAsset: Assets/_BajoPresion/Scenes/MainMenu.unity
+    lastSelectedAsset: 
     lastClickedTab: -1
-    previousTab: 0
+    previousTab: 3
   - tracker:
       mostClicked:
       - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"AudioManager[0]"}'
-        count: 8
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
-          [0]"}'
-        count: 7
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
-        count: 5
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]"}'
-        count: 2
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"LocalizationManager[0]"}'
+        - 
         count: 1
-        gameObjects:
-        - {fileID: 0}
+        gameObjects: []
       recentlyClicked:
       - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
-          [0]"}'
+        - 
         count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"AudioManager[0]"}'
+        gameObjects: []
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
+        gameObjects: []
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"LocalizationManager[0]"}'
+        gameObjects: []
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]"}'
+        gameObjects: []
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
+        gameObjects: []
       - paths: []
         count: 1
         gameObjects: []
@@ -339,7 +370,7 @@ MonoBehaviour:
       recentlyClickedContents: []
     sceneGUID: cdb63d7c2bf1e784887244b62c3003ec
     sceneName: MainMenu
-    lastSaveTimePrint: 12:00 AM (November 30, 2026)
+    lastSaveTimePrint: 04:11 AM (November 30, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -350,32 +381,31 @@ MonoBehaviour:
     suggestedHeight: 0
     userAssetViewSize: -1
     previewHeight: 0
-    scrollPosition: {x: 0, y: 0}
+    scrollPosition: {x: 0, y: 84}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 126
+    lastValidTabWidth: 93
     alreadyCalculatedHeight: 0
     lastKnownHeight: 0
     tabs:
-    - path: '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
-        [0]"}'
+    - path: '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"SceneMusic[0]"}'
       paths: []
-      tabWidth: 123
-      name: 'SettingsPanelRoot '
-      icon: {fileID: -1575620288787673585, guid: 0000000000000000d000000000000000, type: 0}
-      shortName: SettingsPanelRoot
+      tabWidth: 90
+      name: SceneMusic
+      icon: {fileID: 5988843443690612340, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: SceneMusic
       filterString: 
       newTab: 0
-      scrollPosition: 0
+      scrollPosition: 84
       isSelected: 0
       allCollapsed: 0
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: SettingsPanelRoot
+        m_Text: SceneMusic
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "SettingsPanelRoot\u200B"
+        m_TextWithWhitespace: "SceneMusic\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
@@ -423,9 +453,22 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: recttransform
-        niceComponentName: rect transform
+        componentName: transform
+        niceComponentName: transform
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: audiosource
+        niceComponentName: audio source
       historyPaths:
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"SceneMusic[0]"}'
+        prefab: 0
       - paths:
         - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
           [0]"}'
@@ -438,33 +481,32 @@ MonoBehaviour:
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
-      - 93b1dab858b5f8d4085c0c1ac3d7718a
+      - 959eb5b8f34b42b429e36125f8e1b005
     - assetGUIDs:
-      - ea84e04815c25b34d8ed140bf9d287de
-    - assetGUIDs:
-      - cdb63d7c2bf1e784887244b62c3003ec
+      - 30c53d11ea2a11d419b238e9d731e0dc
     - assetGUIDs:
       - 51a44309c881c934288637c2a8f00cef
     - assetGUIDs:
+      - cdb63d7c2bf1e784887244b62c3003ec
+    - assetGUIDs:
+      - ce0c6f7861a09334a86606ed21f29b16
+    - assetGUIDs:
+      - 44b55f2056d35ee4f9ccd550c7ae9b12
+    - assetGUIDs:
+      - 1e5a5b9a1a621b34ca42eb228ec0d5a9
+    - assetGUIDs:
       - a4bc1615e553e694daa714258e2eb1e6
     - assetGUIDs:
-      - becc8b52c410b034b88040264ce8c64e
+      - dbf0ad0b368429d42a4878f0fcc31d8c
     - assetGUIDs:
-      - 69619712e7615984ea170ccef8c9b414
+      - 0a9f56456767b2245833a5653500e3f4
     - assetGUIDs:
-      - e89ede4d76b03a243b3a2a1f59f54a57
-    - assetGUIDs:
-      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
-    - assetGUIDs:
-      - 1ccc887783db0a345ae2e8872789f81a
-    - assetGUIDs:
-      - 1ccc887783db0a345ae2e8872789f81a
-      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
-    targetObject: {fileID: 11500000, guid: 93b1dab858b5f8d4085c0c1ac3d7718a, type: 3}
+      - 4e4228adc690dcd4c88be3dd2830a500
+    targetObject: {fileID: 0}
     targetObjects: []
-    lastSelectedAsset: Assets/_BajoPresion/Scripts/Managers/AudioSettingsUI.cs
+    lastSelectedAsset: 
     lastClickedTab: -1
-    previousTab: 0
-  tipsShown: 01000000000000000100000001000000010000000100000001000000010000000100000000000000010000000100000001000000010000000000000000000000000000000100000001000000010000000100000000000000000000000000000000000000010000000100000001000000010000000100000001000000010000000100000001000000010000000000000000000000010000000100000000000000010000000000000001000000010000000100000000000000
+    previousTab: 3
+  tipsShown: 01000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
   playModeStartScene: {}
   enteringPlayMode: 0

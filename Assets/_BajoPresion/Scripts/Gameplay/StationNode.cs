@@ -1,96 +1,96 @@
 using System;
-using System.Collections;
 using UnityEngine;
 
 public class StationNode : MonoBehaviour
 {
-    [SerializeField] private float _repairDuration = 2.5f;
+    [SerializeField] private float _repairDuration = 3f;
+    [SerializeField] private float _repairDecaySpeed = 0.35f;
+    [SerializeField] private float _pressureWeight = 1f;
+    [SerializeField] private float _pressureReliefOnRepair = 0f;
     [SerializeField] private SpriteRenderer _visual;
-    [SerializeField] private bool _startBrokenForTest;
-
-    [SerializeField] private Color _normalColor = Color.green;
+    [SerializeField] private Color _normalColor = Color.gray;
     [SerializeField] private Color _brokenColor = Color.red;
-    [SerializeField] private Color _repairingColor = Color.yellow;
 
-    public bool IsBroken { get; private set; }
-    public float RepairProgress { get; private set; }
-
-    public event Action<StationNode> OnStationBroken;
-    public event Action<StationNode> OnStationRepaired;
-
+    private float _repairTimer;
+    private bool _isBroken;
     private bool _isRepairing;
+    private bool _isPlaying = true;
+
+    public bool IsBroken => _isBroken;
+    public float PressureWeight => _pressureWeight;
+    public float PressureReliefOnRepair => _pressureReliefOnRepair;
+
+    public event Action<bool> OnBrokenStateChanged;
+    public event Action<float> OnRepairProgressChanged;
+    public event Action<bool> OnRepairingStateChanged;
 
     private void Start()
     {
         _visual.color = _normalColor;
-
-        if (_startBrokenForTest)
-        {
-            TriggerFault();
-        }
+        GameStateManager.Instance.OnGameStateChanged += HandleGameStateChanged;
     }
 
-    public void TriggerFault()
+    private void OnDestroy()
     {
-        if (IsBroken) return;
-
-        IsBroken = true;
-        RepairProgress = 0f;
-        _visual.color = _brokenColor;
-        OnStationBroken?.Invoke(this);
+        GameStateManager.Instance.OnGameStateChanged -= HandleGameStateChanged;
     }
 
-    public void SetRepairing(bool active)
+    private void Update()
     {
-        if (!IsBroken) return;
+        if (!_isPlaying || !_isBroken) return;
 
-        if (active && !_isRepairing)
+        if (_isRepairing)
         {
-            _isRepairing = true;
-            _visual.color = _repairingColor;
-            StartCoroutine(RepairRoutine());
-        }
-        else if (!active && _isRepairing)
-        {
-            _isRepairing = false;
-            StopAllCoroutines();
-            _visual.color = _brokenColor;
-        }
-    }
+            _repairTimer += Time.deltaTime;
+            OnRepairProgressChanged?.Invoke(Mathf.Clamp01(_repairTimer / _repairDuration));
 
-    private IEnumerator RepairRoutine()
-    {
-        while (IsBroken)
-        {
-            if (GameStateManager.Instance.CurrentGameState == GameState.Paused)
-            {
-                yield return new WaitWhile(() => GameStateManager.Instance.CurrentGameState == GameState.Paused);
-            }
-
-            if (!GameStateManager.Instance.IsPlaying)
-            {
-                _isRepairing = false;
-                yield break;
-            }
-
-            RepairProgress = Mathf.Clamp01(RepairProgress + (Time.deltaTime / _repairDuration));
-
-            if (RepairProgress >= 1f)
+            if (_repairTimer >= _repairDuration)
             {
                 CompleteRepair();
-                yield break;
             }
-
-            yield return null;
         }
+        else if (_repairTimer > 0f)
+        {
+            _repairTimer = Mathf.Max(0f, _repairTimer - _repairDecaySpeed * Time.deltaTime);
+            OnRepairProgressChanged?.Invoke(_repairTimer / _repairDuration);
+        }
+    }
+
+    public void BreakStation()
+    {
+        if (_isBroken) return;
+
+        _isBroken = true;
+        _repairTimer = 0f;
+        _visual.color = _brokenColor;
+
+        OnRepairProgressChanged?.Invoke(0f);
+        OnBrokenStateChanged?.Invoke(true);
+    }
+
+    public void SetRepairing(bool repairing)
+    {
+        if (!_isBroken || !_isPlaying) repairing = false;
+        if (_isRepairing == repairing) return;
+
+        _isRepairing = repairing;
+        OnRepairingStateChanged?.Invoke(_isRepairing);
     }
 
     private void CompleteRepair()
     {
-        IsBroken = false;
-        _isRepairing = false;
-        RepairProgress = 0f;
+        _isBroken = false;
+        _repairTimer = 0f;
         _visual.color = _normalColor;
-        OnStationRepaired?.Invoke(this);
+
+        SetRepairing(false);
+        OnRepairProgressChanged?.Invoke(0f);
+        OnBrokenStateChanged?.Invoke(false);
+    }
+
+    private void HandleGameStateChanged(GameState newState)
+    {
+        _isPlaying = newState == GameState.Playing;
+        if (!_isPlaying) SetRepairing(false);
     }
 }

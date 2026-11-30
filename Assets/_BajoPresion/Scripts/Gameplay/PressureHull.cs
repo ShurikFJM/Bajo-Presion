@@ -1,5 +1,4 @@
 using System;
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -8,105 +7,102 @@ public class PressureHull : MonoBehaviour
     [SerializeField] private StationNode[] _stations;
     [SerializeField] private float _matchDuration = 300f;
     [SerializeField] private float _maxPressure = 100f;
-    [SerializeField] private float _pressurePerBrokenStation = 4f;
-    [SerializeField] private float _pressureRecoveryRate = 1.5f;
-    [SerializeField] private float _initialFaultInterval = 12f;
-    [SerializeField] private float _minFaultInterval = 5f;
-    [SerializeField] private float _firstFaultDelay = 3f;
+    [SerializeField] private float _pressurePerWeight = 2.5f;
+    [SerializeField] private float _passiveReliefRate = 1.2f;
+    [SerializeField] private float _startBreakInterval = 13f;
+    [SerializeField] private float _minBreakInterval = 6f;
 
-    public float RemainingTime { get; private set; }
-    public float CurrentPressure { get; private set; }
-    public float PressureNormalized => CurrentPressure / _maxPressure;
+    private readonly List<StationNode> _workingStations = new();
+    private float _timeRemaining;
+    private float _currentPressure;
+    private float _breakTimer = 4f;
 
-    public event Action<float> OnTimeChanged;
     public event Action<float> OnPressureChanged;
-
-    private readonly List<StationNode> _healthyStations = new List<StationNode>();
+    public event Action<float> OnTimeChanged;
 
     private void Start()
     {
-        RemainingTime = _matchDuration;
-        CurrentPressure = 0f;
-
-        OnTimeChanged?.Invoke(RemainingTime);
-        OnPressureChanged?.Invoke(PressureNormalized);
-
-        StartCoroutine(MatchLoopRoutine());
-    }
-
-    private IEnumerator MatchLoopRoutine()
-    {
-        yield return null;
-        float faultTimer = _firstFaultDelay;
-
-        while (RemainingTime > 0f && CurrentPressure < _maxPressure)
+        _timeRemaining = _matchDuration;
+        for (int i = 0; i < _stations.Length; i++)
         {
-            if (GameStateManager.Instance.CurrentGameState == GameState.Paused)
-            {
-                yield return new WaitWhile(() => GameStateManager.Instance.CurrentGameState == GameState.Paused);
-            }
-
-            if (!GameStateManager.Instance.IsPlaying) yield break;
-
-            float dt = Time.deltaTime;
-            RemainingTime = Mathf.Max(0f, RemainingTime - dt);
-            UpdatePressure(dt);
-
-            faultTimer -= dt;
-            if (faultTimer <= 0f)
-            {
-                BreakRandomStation();
-                float progress = 1f - (RemainingTime / _matchDuration);
-                faultTimer = Mathf.Lerp(_initialFaultInterval, _minFaultInterval, progress);
-            }
-
-            OnTimeChanged?.Invoke(RemainingTime);
-            OnPressureChanged?.Invoke(PressureNormalized);
-
-            if (CurrentPressure >= _maxPressure)
-            {
-                Debug.Log("Colapso Inminente");
-                GameStateManager.Instance.SetState(GameState.GameOver);
-                yield break;
-            }
-
-            if (RemainingTime <= 0f)
-            {
-                Debug.Log("Descenso completado");
-                GameStateManager.Instance.SetState(GameState.Victory);
-                yield break;
-            }
-
-            yield return null;
+            StationNode station = _stations[i];
+            station.OnBrokenStateChanged += broken => HandleStationStateChanged(station, broken);
         }
+
+        OnTimeChanged?.Invoke(_timeRemaining);
+        OnPressureChanged?.Invoke(0f);
+
     }
 
-    private void UpdatePressure(float deltaTime)
+    private void Update()
     {
+        if (GameStateManager.Instance.CurrentGameState != GameState.Playing) return;
+
+        UpdateTimer();
+        UpdatePressure();
+        UpdateFailures();
+    }
+
+    private void UpdateTimer()
+    {
+        _timeRemaining = Mathf.Max(0f, _timeRemaining - Time.deltaTime);
+        OnTimeChanged?.Invoke(_timeRemaining);
+        if (_timeRemaining <= 0f) GameStateManager.Instance.SetState(GameState.Victory);
+    }
+
+    private void UpdatePressure()
+    {
+        float brokenWeight = 0f;
+        for (int i = 0; i < _stations.Length; i++)
+        {
+            if (_stations[i].IsBroken) brokenWeight += _stations[i].PressureWeight;
+        }
+
+        if (brokenWeight > 0f) _currentPressure += brokenWeight * _pressurePerWeight * Time.deltaTime;
+        else _currentPressure -= _passiveReliefRate * Time.deltaTime;
+
+        _currentPressure = Mathf.Clamp(_currentPressure, 0f, _maxPressure);
+        OnPressureChanged?.Invoke(_currentPressure / _maxPressure);
+        if (_currentPressure >= _maxPressure) GameStateManager.Instance.SetState(GameState.GameOver);
+    }
+
+    private void UpdateFailures()
+    {
+        _breakTimer -= Time.deltaTime;
+        if (_breakTimer > 0f) return;
+
+        float progress = 1f - (_timeRemaining / _matchDuration);
+        int maxSimultaneous = 1;
+        if (progress >= 0.7f) maxSimultaneous = 3;
+        else if (progress >= 0.3f) maxSimultaneous = 2;
+
+        TryBreakRandomStation(maxSimultaneous);
+        _breakTimer = Mathf.Lerp(_startBreakInterval, _minBreakInterval, progress);
+    }
+
+    private void TryBreakRandomStation(int maxSimultaneous)
+    {
+        _workingStations.Clear();
         int brokenCount = 0;
+
         for (int i = 0; i < _stations.Length; i++)
         {
             if (_stations[i].IsBroken) brokenCount++;
+            else _workingStations.Add(_stations[i]);
         }
 
-        float delta = brokenCount > 0
-            ? brokenCount * _pressurePerBrokenStation * deltaTime
-            : -_pressureRecoveryRate * deltaTime;
+        if (brokenCount >= maxSimultaneous || _workingStations.Count == 0) return;
 
-        CurrentPressure = Mathf.Clamp(CurrentPressure + delta, 0f, _maxPressure);
+        int index = UnityEngine.Random.Range(0, _workingStations.Count);
+        _workingStations[index].BreakStation();
     }
 
-    private void BreakRandomStation()
+
+    private void HandleStationStateChanged(StationNode station, bool broken)
     {
-        _healthyStations.Clear();
-        for (int i = 0; i < _stations.Length; i++)
-        {
-            if (!_stations[i].IsBroken) _healthyStations.Add(_stations[i]);
-        }
+        if (broken || station.PressureReliefOnRepair <= 0f) return;
 
-        if (_healthyStations.Count == 0) return;
-
-        int index = UnityEngine.Random.Range(0, _healthyStations.Count);
-        _healthyStations[index].TriggerFault();
+        _currentPressure = Mathf.Max(0f, _currentPressure - station.PressureReliefOnRepair);
+        OnPressureChanged?.Invoke(_currentPressure / _maxPressure);
     }
 }
