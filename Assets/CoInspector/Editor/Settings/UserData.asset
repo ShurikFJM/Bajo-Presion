@@ -17,7 +17,7 @@ MonoBehaviour:
   generalScrollSensitivity: 1
   userInstalls:
   - 1.7.5
-  tabPreviewExpanded: 1
+  tabPreviewExpanded: 0
   softWheelScrolling: 1
   middleScrollMode: 1
   newTabIfLocked: 0
@@ -67,116 +67,51 @@ MonoBehaviour:
   - tracker:
       mostClicked:
       - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
-        count: 24
-        gameObjects:
-        - {fileID: 0}
-        - {fileID: 0}
-        - {fileID: 0}
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
-        count: 6
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
-        count: 5
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
-        count: 5
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
-        count: 3
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Main Camera[0]"}'
-        count: 2
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Managers[0]"}'
-        count: 2
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
-        count: 2
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Directional Light[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      recentlyClicked:
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Managers[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-        - {fileID: 0}
-        - {fileID: 0}
-        - {fileID: 0}
-      - paths: []
+        - 
         count: 1
         gameObjects: []
       - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
+        - 
         count: 1
-        gameObjects:
-        - {fileID: 0}
+        gameObjects: []
+      recentlyClicked:
       - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
+        - 
         count: 1
-        gameObjects:
-        - {fileID: 0}
+        gameObjects: []
       - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
+        - 
         count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
+        gameObjects: []
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Main Camera[0]"}'
+        gameObjects: []
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Directional Light[0]"}'
+        gameObjects: []
+      - paths: []
         count: 1
-        gameObjects:
-        - {fileID: 0}
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
       mostClickedContents: []
       recentlyClickedContents: []
     sceneGUID: 51a44309c881c934288637c2a8f00cef
-    sceneName: MainMenu
-    lastSaveTimePrint: 03:17 PM (November 29, 2026)
+    sceneName: Gameplay
+    lastSaveTimePrint: 11:51 PM (November 29, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -187,31 +122,260 @@ MonoBehaviour:
     suggestedHeight: 0
     userAssetViewSize: -1
     previewHeight: 0
-    scrollPosition: {x: 0, y: 216}
+    scrollPosition: {x: 0, y: 0}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 62
+    lastValidTabWidth: 106
     alreadyCalculatedHeight: 0
-    lastKnownHeight: 1
+    lastKnownHeight: 0
     tabs:
-    - path: '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
+    - path: '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"GameManager[0]"}'
       paths: []
-      tabWidth: 59
-      name: Player
-      icon: {fileID: 5134774851033864187, guid: 0000000000000000d000000000000000, type: 0}
-      shortName: Player
+      tabWidth: 103
+      name: GameManager
+      icon: {fileID: 148978298399363526, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: GameManager
       filterString: 
       newTab: 0
-      scrollPosition: 216
-      isSelected: 1
+      scrollPosition: 0
+      isSelected: 0
       allCollapsed: 0
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: Player
+        m_Text: GameManager
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "Player\u200B"
+        m_TextWithWhitespace: "GameManager\u200B"
+      multiEditMode: 0
+      locked: 0
+      hasPreview: 0
+      previewHeight: 150
+      debug: 0
+      filtering: 0
+      prefab: 0
+      multiFoldout: 1
+      target: {fileID: 0}
+      targets: []
+      linkedPrefabs: []
+      trackMultiTarget: {fileID: 0}
+      serializedTransform:
+        owner: {fileID: 0}
+        localPosition: {x: 0, y: 0, z: 0}
+        localRotation: {x: 0, y: 0, z: 0, w: 0}
+        localScale: {x: 0, y: 0, z: 0}
+        originalPosition: {x: 0, y: 0, z: 0}
+        originalRotation: {x: 0, y: 0, z: 0, w: 0}
+        originalLocalScale: {x: 0, y: 0, z: 0}
+        anchorMin: {x: 0, y: 0}
+        anchorMax: {x: 0, y: 0}
+        anchoredPosition: {x: 0, y: 0}
+        sizeDelta: {x: 0, y: 0}
+        pivot: {x: 0, y: 0}
+        originalAnchorMin: {x: 0, y: 0}
+        originalAnchorMax: {x: 0, y: 0}
+        originalAnchoredPosition: {x: 0, y: 0}
+        originalSizeDelta: {x: 0, y: 0}
+        originalPivot: {x: 0, y: 0}
+        isRectTransform: 0
+        appliedTransform: 0
+        undidTransform: 0
+        autoSave: 0
+      serializedTransforms: []
+      savePlayModeTransform: 0
+      index: 0
+      historyPosition: 0
+      componentMaps:
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: transform
+        niceComponentName: transform
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: pausecontroller
+        niceComponentName: pause controller
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 0
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: pressurehull
+        niceComponentName: pressure hull
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: languagebuttonui
+        niceComponentName: language button ui
+      historyPaths:
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"GameManager[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"AudioManager[0]"}'
+        prefab: 0
+      owner: {fileID: 0}
+    closedTabs: []
+    playModeTransforms: []
+    historyAssets:
+    - assetGUIDs:
+      - cdb63d7c2bf1e784887244b62c3003ec
+    - assetGUIDs:
+      - 51a44309c881c934288637c2a8f00cef
+    - assetGUIDs:
+      - a4bc1615e553e694daa714258e2eb1e6
+    - assetGUIDs:
+      - 93b1dab858b5f8d4085c0c1ac3d7718a
+    - assetGUIDs:
+      - becc8b52c410b034b88040264ce8c64e
+    - assetGUIDs:
+      - 69619712e7615984ea170ccef8c9b414
+    - assetGUIDs:
+      - e89ede4d76b03a243b3a2a1f59f54a57
+    - assetGUIDs:
+      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
+    - assetGUIDs:
+      - 1ccc887783db0a345ae2e8872789f81a
+    - assetGUIDs:
+      - 1ccc887783db0a345ae2e8872789f81a
+      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
+    - assetGUIDs:
+      - 65f6b141ae5f0e24dbcec354aafb9163
+    targetObject: {fileID: 102900000, guid: cdb63d7c2bf1e784887244b62c3003ec, type: 3}
+    targetObjects: []
+    lastSelectedAsset: Assets/_BajoPresion/Scenes/MainMenu.unity
+    lastClickedTab: -1
+    previousTab: 0
+  - tracker:
+      mostClicked:
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"AudioManager[0]"}'
+        count: 8
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
+          [0]"}'
+        count: 7
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
+        count: 5
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]"}'
+        count: 2
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"LocalizationManager[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      recentlyClicked:
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
+          [0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"AudioManager[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"LocalizationManager[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]"}'
+        count: 1
+        gameObjects:
+        - {fileID: 0}
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      mostClickedContents: []
+      recentlyClickedContents: []
+    sceneGUID: cdb63d7c2bf1e784887244b62c3003ec
+    sceneName: MainMenu
+    lastSaveTimePrint: 12:00 AM (November 30, 2026)
+    gracePeriod: 3
+    activeIndex: 0
+    checkingToLoad: 0
+    assetsCollapsed: 0
+    lockedAsset: 0
+    maximizedAssetView: 0
+    showImportSettings: 0
+    suggestedHeight: 0
+    userAssetViewSize: -1
+    previewHeight: 0
+    scrollPosition: {x: 0, y: 0}
+    toolbarScrollPosition: {x: 0, y: 0}
+    rawUserHeight: 0
+    lastValidTabWidth: 126
+    alreadyCalculatedHeight: 0
+    lastKnownHeight: 0
+    tabs:
+    - path: '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
+        [0]"}'
+      paths: []
+      tabWidth: 123
+      name: 'SettingsPanelRoot '
+      icon: {fileID: -1575620288787673585, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: SettingsPanelRoot
+      filterString: 
+      newTab: 0
+      scrollPosition: 0
+      isSelected: 0
+      allCollapsed: 0
+      runtimeFoldouts: 
+      runtimeMultiComponents: []
+      tabTextContent:
+        m_Text: SettingsPanelRoot
+        m_Image: {fileID: 0}
+        m_Tooltip: 
+        m_TextWithWhitespace: "SettingsPanelRoot\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
@@ -259,105 +423,48 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: transform
-        niceComponentName: transform
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 1
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: spriterenderer
-        niceComponentName: sprite renderer
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 1
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: rigidbody2d
-        niceComponentName: rigidbody 2d
-      - index: 0
-        component: {fileID: 0}
-        missingComponentID:
-          m_rawData: 0
-        foldout: 1
-        focusAfter: 0
-        awaitingScroll: 0
-        hidden: 0
-        componentName: submarineplayer
-        niceComponentName: submarine player
+        componentName: recttransform
+        niceComponentName: rect transform
       historyPaths:
       - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Player[0]"}'
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot
+          [0]"}'
         prefab: 0
       - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Managers[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"//Mapa[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"//Gameplay[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"//Managers[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Piso[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Techo[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedI[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"ParedD[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"Main Camera[0]"}'
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"AudioManager[0]"}'
         prefab: 0
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
     - assetGUIDs:
-      - 959eb5b8f34b42b429e36125f8e1b005
+      - 93b1dab858b5f8d4085c0c1ac3d7718a
     - assetGUIDs:
-      - 4b175383fe342ec49a06de4cd6e7ba49
+      - ea84e04815c25b34d8ed140bf9d287de
     - assetGUIDs:
       - cdb63d7c2bf1e784887244b62c3003ec
     - assetGUIDs:
-      - 30c53d11ea2a11d419b238e9d731e0dc
-    - assetGUIDs:
-      - 28b58f5ddf13b5043902d9bec5cb23e4
-    - assetGUIDs:
-      - 2bd52473be345154a9a23f1ca59266a2
-    - assetGUIDs:
-      - ddc412f6210687b46a6eee6409e528b5
-      - 2bd52473be345154a9a23f1ca59266a2
-    - assetGUIDs:
-      - ddc412f6210687b46a6eee6409e528b5
-    - assetGUIDs:
-      - c00740fc41ed21d4aa66d5269c5f9b71
-    - assetGUIDs:
       - 51a44309c881c934288637c2a8f00cef
-    targetObject: {fileID: 0}
+    - assetGUIDs:
+      - a4bc1615e553e694daa714258e2eb1e6
+    - assetGUIDs:
+      - becc8b52c410b034b88040264ce8c64e
+    - assetGUIDs:
+      - 69619712e7615984ea170ccef8c9b414
+    - assetGUIDs:
+      - e89ede4d76b03a243b3a2a1f59f54a57
+    - assetGUIDs:
+      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
+    - assetGUIDs:
+      - 1ccc887783db0a345ae2e8872789f81a
+    - assetGUIDs:
+      - 1ccc887783db0a345ae2e8872789f81a
+      - d9743a1a7ff5ba84c9ddd2f1fa4cb0e9
+    targetObject: {fileID: 11500000, guid: 93b1dab858b5f8d4085c0c1ac3d7718a, type: 3}
     targetObjects: []
-    lastSelectedAsset: 
+    lastSelectedAsset: Assets/_BajoPresion/Scripts/Managers/AudioSettingsUI.cs
     lastClickedTab: -1
     previousTab: 0
-  tipsShown: 01000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  tipsShown: 01000000000000000100000001000000010000000100000001000000010000000100000000000000010000000100000001000000010000000000000000000000000000000100000001000000010000000100000000000000000000000000000000000000010000000100000001000000010000000100000001000000010000000100000001000000010000000000000000000000010000000100000000000000010000000000000001000000010000000100000000000000
   playModeStartScene: {}
   enteringPlayMode: 0

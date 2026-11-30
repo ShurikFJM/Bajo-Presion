@@ -1,0 +1,20 @@
+Key,Spanish,English
+GAME_TITLE,Bajo Presión,Under Pressure
+MENU_PLAY,Jugar,Play
+MENU_SETTINGS,Ajustes,Settings
+MENU_EXIT,Salir,Exit
+SETTINGS_TITLE,Ajustes,Settings
+SETTINGS_MASTER,Volumen General,Master Volume
+SETTINGS_MUSIC,Volumen de Música,Music Volume
+SETTINGS_SFX,Volumen de Efectos,SFX Volume
+SETTINGS_LANGUAGE_LABEL,Idioma,Language
+SETTINGS_LANGUAGE_VALUE,Español,English
+SETTINGS_BACK,Volver,Back
+HUD_TIME,Tiempo,Time
+PAUSE_TITLE,Pausa,Paused
+PAUSE_RESUME,Reanudar,Resume
+PAUSE_MAIN_MENU,Menú Principal,Main Menu
+VICTORY_TITLE,Descenso Completado,Descent Complete
+VICTORY_RETRY,Jugar de Nuevo,Play Again
+GAMEOVER_TITLE,Casco Colapsado,Hull Collapsed
+GAMEOVER_RETRY,Reintentar,Retry
