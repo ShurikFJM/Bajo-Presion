@@ -6,9 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_BajoPresion/Scenes/Gameplay.unity
-    guid: 51a44309c881c934288637c2a8f00cef
-  - enabled: 1
     path: Assets/_BajoPresion/Scenes/MainMenu.unity
     guid: cdb63d7c2bf1e784887244b62c3003ec
+  - enabled: 1
+    path: Assets/_BajoPresion/Scenes/Gameplay.unity
+    guid: 51a44309c881c934288637c2a8f00cef
   m_configObjects: {}
