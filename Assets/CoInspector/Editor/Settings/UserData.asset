@@ -65,13 +65,63 @@ MonoBehaviour:
   generalScrollSpeed: 18
   sessions:
   - tracker:
-      mostClicked: []
-      recentlyClicked: []
+      mostClicked:
+      - paths:
+        - 
+        count: 2
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      recentlyClicked:
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
       mostClickedContents: []
       recentlyClickedContents: []
     sceneGUID: 51a44309c881c934288637c2a8f00cef
     sceneName: Gameplay
-    lastSaveTimePrint: 04:56 PM (November 30, 2026)
+    lastSaveTimePrint: 08:48 PM (November 30, 2026)
     gracePeriod: 3
     activeIndex: 0
     checkingToLoad: 0
@@ -85,209 +135,16 @@ MonoBehaviour:
     scrollPosition: {x: 0, y: 0}
     toolbarScrollPosition: {x: 0, y: 0}
     rawUserHeight: 0
-    lastValidTabWidth: 64
+    lastValidTabWidth: 109
     alreadyCalculatedHeight: 0
-    lastKnownHeight: 1
+    lastKnownHeight: 0
     tabs:
-    - path: 
+    - path: '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"PanelesCanvas[0]"}'
       paths: []
-      tabWidth: 61
-      name: 
-      icon: {fileID: 0}
-      shortName: New Tab
-      filterString: 
-      newTab: 1
-      scrollPosition: 0
-      isSelected: 0
-      allCollapsed: 0
-      runtimeFoldouts: 
-      runtimeMultiComponents: []
-      tabTextContent:
-        m_Text: New Tab
-        m_Image: {fileID: 0}
-        m_Tooltip: 
-        m_TextWithWhitespace: "New Tab\u200B"
-      multiEditMode: 0
-      locked: 0
-      hasPreview: 0
-      previewHeight: 150
-      debug: 0
-      filtering: 0
-      prefab: 0
-      multiFoldout: 1
-      target: {fileID: 0}
-      targets: []
-      linkedPrefabs: []
-      trackMultiTarget: {fileID: 0}
-      serializedTransform:
-        owner: {fileID: 0}
-        localPosition: {x: 0, y: 0, z: 0}
-        localRotation: {x: 0, y: 0, z: 0, w: 0}
-        localScale: {x: 0, y: 0, z: 0}
-        originalPosition: {x: 0, y: 0, z: 0}
-        originalRotation: {x: 0, y: 0, z: 0, w: 0}
-        originalLocalScale: {x: 0, y: 0, z: 0}
-        anchorMin: {x: 0, y: 0}
-        anchorMax: {x: 0, y: 0}
-        anchoredPosition: {x: 0, y: 0}
-        sizeDelta: {x: 0, y: 0}
-        pivot: {x: 0, y: 0}
-        originalAnchorMin: {x: 0, y: 0}
-        originalAnchorMax: {x: 0, y: 0}
-        originalAnchoredPosition: {x: 0, y: 0}
-        originalSizeDelta: {x: 0, y: 0}
-        originalPivot: {x: 0, y: 0}
-        isRectTransform: 0
-        appliedTransform: 0
-        undidTransform: 0
-        autoSave: 0
-      serializedTransforms: []
-      savePlayModeTransform: 0
-      index: 0
-      historyPosition: 0
-      componentMaps: []
-      historyPaths: []
-      owner: {fileID: 0}
-    closedTabs: []
-    playModeTransforms: []
-    historyAssets:
-    - assetGUIDs:
-      - 51a44309c881c934288637c2a8f00cef
-    - assetGUIDs:
-      - cdb63d7c2bf1e784887244b62c3003ec
-    - assetGUIDs:
-      - 4b175383fe342ec49a06de4cd6e7ba49
-    - assetGUIDs:
-      - 854845bcc0b21fd4da8a22ce1575aa47
-    - assetGUIDs:
-      - b2b168d4fa3a4164fa2e85713b09ebe0
-    - assetGUIDs:
-      - e064811bb936c0348b56ab078d48e318
-    - assetGUIDs:
-      - aaa33c0df6895ee449eadb7a735404af
-    - assetGUIDs:
-      - 87e985bb1b7d4ba4a90bcfdba9853f5a
-    - assetGUIDs:
-      - 1b77f42c09b4d1647a9ce40be0d02068
-    - assetGUIDs:
-      - e3d0216f66e72b4408e3844befe74bcd
-    - assetGUIDs:
-      - 69a6813a091f95246b6af153a5af3d2e
-    targetObject: {fileID: 102900000, guid: 51a44309c881c934288637c2a8f00cef, type: 3}
-    targetObjects: []
-    lastSelectedAsset: Assets/_BajoPresion/Scenes/Gameplay.unity
-    lastClickedTab: -1
-    previousTab: 0
-  - tracker:
-      mostClicked:
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
-        count: 4
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"Global Light 2D[0]"}'
-        count: 2
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]/PlayButton[0]"}'
-        count: 2
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/Image[0]"}'
-        count: 2
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]/PlayButton[0]/Text
-          (TMP)[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"SceneMusic[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      recentlyClicked:
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths: []
-        count: 1
-        gameObjects: []
-      - paths: []
-        count: 1
-        gameObjects: []
-      - paths: []
-        count: 1
-        gameObjects: []
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"SceneMusic[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/Image[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]/PlayButton[0]/Text
-          (TMP)[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]/PlayButton[0]"}'
-        count: 1
-        gameObjects:
-        - {fileID: 0}
-      - paths: []
-        count: 1
-        gameObjects: []
-      mostClickedContents: []
-      recentlyClickedContents: []
-    sceneGUID: cdb63d7c2bf1e784887244b62c3003ec
-    sceneName: MainMenu
-    lastSaveTimePrint: 04:44 PM (November 30, 2026)
-    gracePeriod: 3
-    activeIndex: 0
-    checkingToLoad: 0
-    assetsCollapsed: 0
-    lockedAsset: 0
-    maximizedAssetView: 0
-    showImportSettings: 0
-    suggestedHeight: 0
-    userAssetViewSize: -1
-    previewHeight: 0
-    scrollPosition: {x: 0, y: 0}
-    toolbarScrollPosition: {x: 0, y: 0}
-    rawUserHeight: 0
-    lastValidTabWidth: 105
-    alreadyCalculatedHeight: 0
-    lastKnownHeight: 1
-    tabs:
-    - path: '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
-      paths: []
-      tabWidth: 102
-      name: MenuManager
-      icon: {fileID: 148978298399363526, guid: 0000000000000000d000000000000000, type: 0}
-      shortName: MenuManager
+      tabWidth: 106
+      name: PanelesCanvas
+      icon: {fileID: 6918890264710435130, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: PanelesCanvas
       filterString: 
       newTab: 0
       scrollPosition: 0
@@ -296,10 +153,10 @@ MonoBehaviour:
       runtimeFoldouts: 
       runtimeMultiComponents: []
       tabTextContent:
-        m_Text: MenuManager
+        m_Text: PanelesCanvas
         m_Image: {fileID: 0}
         m_Tooltip: 
-        m_TextWithWhitespace: "MenuManager\u200B"
+        m_TextWithWhitespace: "PanelesCanvas\u200B"
       multiEditMode: 0
       locked: 0
       hasPreview: 0
@@ -347,8 +204,8 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: transform
-        niceComponentName: transform
+        componentName: recttransform
+        niceComponentName: rect transform
       - index: 0
         component: {fileID: 0}
         missingComponentID:
@@ -357,8 +214,8 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: mainmenumanager
-        niceComponentName: main menu manager
+        componentName: canvas
+        niceComponentName: canvas
       - index: 0
         component: {fileID: 0}
         missingComponentID:
@@ -367,35 +224,57 @@ MonoBehaviour:
         focusAfter: 0
         awaitingScroll: 0
         hidden: 0
-        componentName: languagebuttonui
-        niceComponentName: language button ui
+        componentName: canvasscaler
+        niceComponentName: canvas scaler
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: graphicraycaster
+        niceComponentName: graphic raycaster
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: gameplayhud
+        niceComponentName: gameplay hud
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: gameplaymenusui
+        niceComponentName: gameplay menus ui
       historyPaths:
       - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MenuManager[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"PanelesCanvas[0]"}'
         prefab: 0
       - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"SceneMusic[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"PanelesCanvas[0]/SettingsPanelRoot[0]"}'
         prefab: 0
       - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/Image[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"PanelesCanvas[0]/SettingsPanelRoot[0]/Dropdown[0]"}'
         prefab: 0
       - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]/PlayButton[0]/Text
-          (TMP)[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/MainMenuPanelRoot[0]/PlayButton[0]"}'
-        prefab: 0
-      - paths:
-        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"Global Light 2D[0]"}'
+        - '{"sceneGUID":"51a44309c881c934288637c2a8f00cef","path":"CanvasGameplay[0]"}'
         prefab: 0
       owner: {fileID: 0}
     closedTabs: []
     playModeTransforms: []
     historyAssets:
+    - assetGUIDs:
+      - 51a44309c881c934288637c2a8f00cef
     - assetGUIDs:
       - cdb63d7c2bf1e784887244b62c3003ec
     - assetGUIDs:
@@ -416,13 +295,252 @@ MonoBehaviour:
       - e3d0216f66e72b4408e3844befe74bcd
     - assetGUIDs:
       - 69a6813a091f95246b6af153a5af3d2e
-    - assetGUIDs:
-      - 0ce2f42f8191ffd4ea496017b7a8a05e
-    targetObject: {fileID: 0}
+    targetObject: {fileID: 102900000, guid: 51a44309c881c934288637c2a8f00cef, type: 3}
     targetObjects: []
-    lastSelectedAsset: 
+    lastSelectedAsset: Assets/_BajoPresion/Scenes/Gameplay.unity
     lastClickedTab: -1
     previousTab: 0
-  tipsShown: 01000000000000000000000001000000000000000000000000000000000000000100000000000000000000000100000000000000000000000000000001000000010000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000001000000010000000000000001000000010000000000000001000000010000000100000000000000000000000000000000000000000000000000000001000000
+  - tracker:
+      mostClicked:
+      - paths:
+        - 
+        count: 14
+        gameObjects: []
+      - paths:
+        - 
+        count: 4
+        gameObjects: []
+      - paths:
+        - 
+        count: 3
+        gameObjects: []
+      - paths:
+        - 
+        count: 2
+        gameObjects: []
+      - paths:
+        - 
+        count: 2
+        gameObjects: []
+      - paths:
+        - 
+        count: 2
+        gameObjects: []
+      - paths:
+        - 
+        count: 2
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      recentlyClicked:
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths:
+        - 
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      - paths: []
+        count: 1
+        gameObjects: []
+      mostClickedContents: []
+      recentlyClickedContents: []
+    sceneGUID: cdb63d7c2bf1e784887244b62c3003ec
+    sceneName: MainMenu
+    lastSaveTimePrint: 08:46 PM (November 30, 2026)
+    gracePeriod: 3
+    activeIndex: 0
+    checkingToLoad: 0
+    assetsCollapsed: 0
+    lockedAsset: 0
+    maximizedAssetView: 0
+    showImportSettings: 0
+    suggestedHeight: 0
+    userAssetViewSize: -1
+    previewHeight: 0
+    scrollPosition: {x: 0, y: 486}
+    toolbarScrollPosition: {x: 0, y: 0}
+    rawUserHeight: 0
+    lastValidTabWidth: 84
+    alreadyCalculatedHeight: 0
+    lastKnownHeight: 0
+    tabs:
+    - path: '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot[0]/Dropdown[0]"}'
+      paths: []
+      tabWidth: 81
+      name: Dropdown
+      icon: {fileID: -3593279590788295529, guid: 0000000000000000d000000000000000, type: 0}
+      shortName: Dropdown
+      filterString: 
+      newTab: 0
+      scrollPosition: 486
+      isSelected: 0
+      allCollapsed: 0
+      runtimeFoldouts: 
+      runtimeMultiComponents: []
+      tabTextContent:
+        m_Text: Dropdown
+        m_Image: {fileID: 0}
+        m_Tooltip: 
+        m_TextWithWhitespace: "Dropdown\u200B"
+      multiEditMode: 0
+      locked: 0
+      hasPreview: 1
+      previewHeight: 13
+      debug: 0
+      filtering: 0
+      prefab: 0
+      multiFoldout: 1
+      target: {fileID: 0}
+      targets: []
+      linkedPrefabs: []
+      trackMultiTarget: {fileID: 0}
+      serializedTransform:
+        owner: {fileID: 0}
+        localPosition: {x: 0, y: 0, z: 0}
+        localRotation: {x: 0, y: 0, z: 0, w: 0}
+        localScale: {x: 0, y: 0, z: 0}
+        originalPosition: {x: 0, y: 0, z: 0}
+        originalRotation: {x: 0, y: 0, z: 0, w: 0}
+        originalLocalScale: {x: 0, y: 0, z: 0}
+        anchorMin: {x: 0, y: 0}
+        anchorMax: {x: 0, y: 0}
+        anchoredPosition: {x: 0, y: 0}
+        sizeDelta: {x: 0, y: 0}
+        pivot: {x: 0, y: 0}
+        originalAnchorMin: {x: 0, y: 0}
+        originalAnchorMax: {x: 0, y: 0}
+        originalAnchoredPosition: {x: 0, y: 0}
+        originalSizeDelta: {x: 0, y: 0}
+        originalPivot: {x: 0, y: 0}
+        isRectTransform: 0
+        appliedTransform: 0
+        undidTransform: 0
+        autoSave: 0
+      serializedTransforms: []
+      savePlayModeTransform: 0
+      index: 0
+      historyPosition: 0
+      componentMaps:
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: recttransform
+        niceComponentName: rect transform
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: canvasrenderer
+        niceComponentName: canvas renderer
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: image
+        niceComponentName: image
+      - index: 0
+        component: {fileID: 0}
+        missingComponentID:
+          m_rawData: 0
+        foldout: 1
+        focusAfter: 0
+        awaitingScroll: 0
+        hidden: 0
+        componentName: tmp_dropdown
+        niceComponentName: tmp_dropdown
+      historyPaths:
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot[0]/Dropdown[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot[0]/ButtonBack[0]"}'
+        prefab: 0
+      - paths:
+        - '{"sceneGUID":"cdb63d7c2bf1e784887244b62c3003ec","path":"MainMenuCanva[0]/SettingsPanelRoot[0]"}'
+        prefab: 0
+      owner: {fileID: 0}
+    closedTabs: []
+    playModeTransforms: []
+    historyAssets:
+    - assetGUIDs:
+      - 51a44309c881c934288637c2a8f00cef
+    - assetGUIDs:
+      - cdb63d7c2bf1e784887244b62c3003ec
+    - assetGUIDs:
+      - 4b175383fe342ec49a06de4cd6e7ba49
+    - assetGUIDs:
+      - 854845bcc0b21fd4da8a22ce1575aa47
+    - assetGUIDs:
+      - b2b168d4fa3a4164fa2e85713b09ebe0
+    - assetGUIDs:
+      - e064811bb936c0348b56ab078d48e318
+    - assetGUIDs:
+      - aaa33c0df6895ee449eadb7a735404af
+    - assetGUIDs:
+      - 87e985bb1b7d4ba4a90bcfdba9853f5a
+    - assetGUIDs:
+      - 1b77f42c09b4d1647a9ce40be0d02068
+    - assetGUIDs:
+      - e3d0216f66e72b4408e3844befe74bcd
+    - assetGUIDs:
+      - 69a6813a091f95246b6af153a5af3d2e
+    targetObject: {fileID: 102900000, guid: 51a44309c881c934288637c2a8f00cef, type: 3}
+    targetObjects: []
+    lastSelectedAsset: Assets/_BajoPresion/Scenes/Gameplay.unity
+    lastClickedTab: -1
+    previousTab: 0
+  tipsShown: 01000000000000000000000001000000000000000000000001000000010000000100000000000000000000000100000000000000010000000000000001000000010000000100000000000000000000000100000000000000010000000100000000000000010000000100000000000000000000000100000001000000010000000100000001000000010000000000000001000000010000000100000000000000000000000000000001000000000000000000000001000000
   playModeStartScene: {}
   enteringPlayMode: 0
